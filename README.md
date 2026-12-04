@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/Sherkar/LeetCode-75/tree/master/0005-longest-palindromic-substring) |
 | [0125-valid-palindrome](https://github.com/Sherkar/LeetCode-75/tree/master/0125-valid-palindrome) |
 | [0409-longest-palindrome](https://github.com/Sherkar/LeetCode-75/tree/master/0409-longest-palindrome) |
+| [1071-greatest-common-divisor-of-strings](https://github.com/Sherkar/LeetCode-75/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1768-merge-strings-alternately](https://github.com/Sherkar/LeetCode-75/tree/master/1768-merge-strings-alternately) |
 ## Greedy
 |  |
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/Sherkar/LeetCode-75/tree/master/0509-fibonacci-number) |
+| [1071-greatest-common-divisor-of-strings](https://github.com/Sherkar/LeetCode-75/tree/master/1071-greatest-common-divisor-of-strings) |
 ## Recursion
 |  |
 | ------- |
@@ -43,4 +45,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/Sherkar/LeetCode-75/tree/master/0509-fibonacci-number) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1071-greatest-common-divisor-of-strings](https://github.com/Sherkar/LeetCode-75/tree/master/1071-greatest-common-divisor-of-strings) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1071-greatest-common-divisor-of-strings](https://github.com/Sherkar/LeetCode-75/tree/master/1071-greatest-common-divisor-of-strings) |
 <!---LeetCode Topics End-->
