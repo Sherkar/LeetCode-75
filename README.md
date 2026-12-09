@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Sherkar/LeetCode-75/tree/master/0005-longest-palindromic-substring) |
 | [0125-valid-palindrome](https://github.com/Sherkar/LeetCode-75/tree/master/0125-valid-palindrome) |
+| [0151-reverse-words-in-a-string](https://github.com/Sherkar/LeetCode-75/tree/master/0151-reverse-words-in-a-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Sherkar/LeetCode-75/tree/master/0345-reverse-vowels-of-a-string) |
 | [0409-longest-palindrome](https://github.com/Sherkar/LeetCode-75/tree/master/0409-longest-palindrome) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Sherkar/LeetCode-75/tree/master/1071-greatest-common-divisor-of-strings) |
@@ -24,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Sherkar/LeetCode-75/tree/master/0005-longest-palindromic-substring) |
 | [0125-valid-palindrome](https://github.com/Sherkar/LeetCode-75/tree/master/0125-valid-palindrome) |
+| [0151-reverse-words-in-a-string](https://github.com/Sherkar/LeetCode-75/tree/master/0151-reverse-words-in-a-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Sherkar/LeetCode-75/tree/master/0345-reverse-vowels-of-a-string) |
 | [1768-merge-strings-alternately](https://github.com/Sherkar/LeetCode-75/tree/master/1768-merge-strings-alternately) |
 ## Dynamic Programming
